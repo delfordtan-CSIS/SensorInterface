@@ -18,9 +18,10 @@ func main() {
 
 	// Create application with options
 	err := wails.Run(&options.App{
-		Title:  "sveltetemplate",
-		Width:  1024,
-		Height: 768,
+		Title:            "sveltetemplate",
+		Width:            1600,
+		Height:           1000,
+		WindowStartState: options.Maximised,
 		AssetServer: &assetserver.Options{
 			Assets: assets,
 		},

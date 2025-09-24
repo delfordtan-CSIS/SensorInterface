@@ -1,6 +1,11 @@
 <script lang="ts">
-  
+    
 </script>
 
 
-<p>Home</p>
+<div class=" justify-center  w-full flex items-center">
+
+
+    <div class="text-center ">Text</div>
+
+</div>
